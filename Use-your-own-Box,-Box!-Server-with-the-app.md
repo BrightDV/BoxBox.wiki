@@ -21,6 +21,7 @@
 
 ![image](https://github.com/BrightDV/BoxBox/assets/92821484/03519dd5-cf22-4378-bae2-94034a359ed6)
 
+Now, reload the page.
 Et voilà! You can now read all the latest articles, watch some videos...
 
 ## Delete a server
