@@ -15,4 +15,4 @@ Major differences:
 | Main Difference       | Discontinued at the end of 2024, but alternatives are being created | Faster but may break at any moment, less detailed              |
 | Standings             | Slow update, win count for teams                                    | Fast update after a GP                                         |
 | Schedule              | Image of weekend with name and year, circuit name for each GP       | Basic image of weekend, city for each GP, **pre-season tests** |
-| Sprint & Race Results | Lap count, fastest lap, DNF reason                                  | Fastest lap ony availabe for the races                         |
+| Sprint & Race Results | Lap count, fastest lap, DNF reason                                  | Fastest lap only available for the races                         |
